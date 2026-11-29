@@ -115,6 +115,16 @@ const slides = [
 ];
 
 // ---------- templates ----------
+// Standalone single-image posts: node render.js post <name>  ->  out/posts/<name>-{ig,tiktok}.png
+const posts = {
+  'umrah-2-airwheel-1-pocket3': {
+    single: true, photo: 'umrah-2airwheel-dji', pos: '50% 85%', area: 'top', align: 'left', band: 40,
+    place: 'Makkah & Madinah', product: '2 Airwheel + 1 Pocket 3',
+    headline: ['Siap ke', '<em>Tanah Suci.</em>'],
+    body: 'Satu keluarga, satu misi umrah. 2 Airwheel bawa beg & jimatkan tenaga untuk ibadah, Pocket 3 simpan setiap detik di Madinah & Makkah.',
+  },
+};
+
 const fileUrl = (p) => 'file://' + path.join(ROOT, p);
 const logo = fileUrl('build/logo-white.png');
 const css = fs.readFileSync(path.join(ROOT, 'fonts/fonts.css'), 'utf8').replace(/\.\.\/fonts\//g, fileUrl('fonts') + '/');
@@ -168,9 +178,11 @@ function storySlide(s, i, n, W, H, fmt) {
   <div style="position:absolute;inset:0;background:${grad}"></div>`;
   return `
   ${bg}
-  ${tk ? '' : `<div class="chrome" style="${chromePos}"><img src="${logo}"><span class="count">${String(i + 1).padStart(2, '0')}/${n}</span></div>`}
+  ${s.single
+    ? `<div class="chrome" style="${chromePos};${tk ? 'justify-content:flex-start;gap:28px' : ''}"><img src="${logo}"><span class="count" style="font-family:'Montserrat';font-weight:800;letter-spacing:.06em">WHATSAPP 019-336 0313</span></div>`
+    : tk ? '' : `<div class="chrome" style="${chromePos}"><img src="${logo}"><span class="count">${String(i + 1).padStart(2, '0')}/${n}</span></div>`}
   <div id="txt" style="position:absolute;left:${pad}px;right:${tk ? 170 : pad}px;${block}text-align:${textAlign}" class="shadow">
-    ${tk ? `<img src="${logo}" style="height:30px;display:block;margin-bottom:22px;filter:drop-shadow(0 2px 8px rgba(14,34,64,.6))">` : ''}
+    ${tk && !s.single ? `<img src="${logo}" style="height:30px;display:block;margin-bottom:22px;filter:drop-shadow(0 2px 8px rgba(14,34,64,.6))">` : ''}
     <div style="display:flex;justify-content:${align === 'right' ? 'flex-end' : 'flex-start'};align-items:center;margin-bottom:26px">
       <span class="tag"><span class="pin"></span>${s.place}</span><span class="prod">${s.product}</span>
     </div>
@@ -282,6 +294,25 @@ function html(s, i, n, fmt) {
 (async () => {
   const [onlyFmt, onlySlide] = process.argv.slice(2);
   const browser = await chromium.launch();
+  if (onlyFmt === 'post') {
+    const names = onlySlide ? [onlySlide] : Object.keys(posts);
+    fs.mkdirSync(path.join(ROOT, 'out/posts'), { recursive: true });
+    for (const name of names) {
+      for (const [fmt, tag] of [['4x5', 'ig-1080x1350'], ['3x4', 'tiktok-1080x1440']]) {
+        const { w, h } = FORMATS[fmt];
+        const page = await browser.newPage({ viewport: { width: w, height: h }, deviceScaleFactor: 1 });
+        const file = path.join(ROOT, 'build', `post-${fmt}.html`);
+        fs.writeFileSync(file, html(posts[name], 0, 1, fmt));
+        await page.goto('file://' + file);
+        await page.evaluate(() => document.fonts.ready);
+        await page.waitForLoadState('networkidle');
+        await page.screenshot({ path: path.join(ROOT, 'out/posts', `${name}-${tag}.png`), type: 'png' });
+        await page.close();
+      }
+    }
+    await browser.close();
+    return console.log('done');
+  }
   for (const fmt of Object.keys(FORMATS)) {
     if (onlyFmt && onlyFmt !== fmt) continue;
     const { w, h, dir } = FORMATS[fmt];
