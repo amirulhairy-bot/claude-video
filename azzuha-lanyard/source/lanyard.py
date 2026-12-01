@@ -168,9 +168,9 @@ def art_block(kind):
     """Both straps: Jalur Gemilang + MALAYSIA, then the big white azzuha logo (80%), no background plate.
     Supplied art in its own coords (pt, x along, y across), mapped into the strand frame."""
     lx, ly = _LX0 / PT, _LCY / PT
-    # one strap ('L') has every element turned 180° in place, like the original flat lanyard
+    # right strap ('R') has every element turned 180° in place, so both straps read inward when worn
     def turn(el, cx_mm, cy_mm):
-        return f'<g transform="rotate(180 {cx_mm/PT:.2f} {cy_mm/PT:.2f})">{el}</g>' if kind == "L" else el
+        return f'<g transform="rotate(180 {cx_mm/PT:.2f} {cy_mm/PT:.2f})">{el}</g>' if kind == "R" else el
     logo_el = turn(ART_LOGO, (_LX0 + _LX1) / 2, _LCY)
     flag_el = turn(ART_FLAG, (FLAG_X0 + FLAG_X1) / 2, 12.9)
     logo_g = (f'<g transform="translate({lx:.2f},{ly:.2f}) scale({LOGO_SCALE}) translate({-lx:.2f},{-ly:.2f})">'
@@ -201,7 +201,10 @@ def strip(side="front", ns="", bleed=0.0):
     """Flat 1000 x 25 strip (origin at finished top-left). front: left half = viewer-left strap, right half = viewer-right strap (both flag + logo)."""
     L, R = ("L", "R") if side == "front" else ("plain", "plain")
     cid = f"{ns}{side}clip{int(bleed*10)}"
-    return (f'<defs><clipPath id="{cid}L"><rect x="{-bleed}" y="{-bleed}" width="{HALF+bleed}" height="{H+2*bleed}"/></clipPath>'
+    # front art is shown turned 180° so the flag/logo read upright in the flat file
+    # (same physical tape: a strip rotated in its own plane is unchanged)
+    rot = f' transform="rotate(180 {HALF} {H/2})"' if side == "front" else ''
+    return (f'<g{rot}><defs><clipPath id="{cid}L"><rect x="{-bleed}" y="{-bleed}" width="{HALF+bleed}" height="{H+2*bleed}"/></clipPath>'
             f'<clipPath id="{cid}R"><rect x="{HALF}" y="{-bleed}" width="{HALF+bleed}" height="{H+2*bleed}"/></clipPath></defs>'
             f'<g clip-path="url(#{cid}R)"><use href="#{ns}s_{R}" transform="translate({HALF},{H}) rotate(-90)"/></g>'
-            f'<g clip-path="url(#{cid}L)"><use href="#{ns}s_{L}" transform="translate({HALF},0) rotate(90)"/></g>')
+            f'<g clip-path="url(#{cid}L)"><use href="#{ns}s_{L}" transform="translate({HALF},0) rotate(90)"/></g></g>')
