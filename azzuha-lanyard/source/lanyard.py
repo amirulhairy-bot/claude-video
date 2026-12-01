@@ -168,9 +168,14 @@ def art_block(kind):
     """Both straps: Jalur Gemilang + MALAYSIA, then the big white azzuha logo (80%), no background plate.
     Supplied art in its own coords (pt, x along, y across), mapped into the strand frame."""
     lx, ly = _LX0 / PT, _LCY / PT
+    # one strap ('L') has every element turned 180° in place, like the original flat lanyard
+    def turn(el, cx_mm, cy_mm):
+        return f'<g transform="rotate(180 {cx_mm/PT:.2f} {cy_mm/PT:.2f})">{el}</g>' if kind == "L" else el
+    logo_el = turn(ART_LOGO, (_LX0 + _LX1) / 2, _LCY)
+    flag_el = turn(ART_FLAG, (FLAG_X0 + FLAG_X1) / 2, 12.9)
     logo_g = (f'<g transform="translate({lx:.2f},{ly:.2f}) scale({LOGO_SCALE}) translate({-lx:.2f},{-ly:.2f})">'
-              f'{_raised(ART_LOGO)}</g>')
-    inner = _raised(ART_FLAG) + logo_g
+              f'{_raised(logo_el)}</g>')
+    inner = _raised(flag_el) + logo_g
     return f'<g transform="matrix(0,{PT:.6f},{-PT:.6f},0,25,{ART_OFF})">{inner}</g>'
 
 

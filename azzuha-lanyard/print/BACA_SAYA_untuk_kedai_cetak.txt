@@ -19,6 +19,8 @@ DEPAN  : Corak bunga hijau zaitun (gaya chintz) + artwork putih dari fail asal
          - Kemudian logo azzuha putih, dikecilkan 80% dari fail asal (119 x 16mm)
          - Tiada panel latar: logo & bendera terus atas corak bunga, dengan garis
            tepi gelap (#1E260A, ~0.4mm) + bayang supaya nampak timbul & tajam
+         - SATU tali: bendera & logo diputar 180° (terbalik) di tempat yang sama,
+           seperti lanyard lama — sila ikut fail, jangan betulkan arah
          - Tiada tulisan website / nama syarikat panjang
 BELAKANG: Corak bunga penuh (tiada logo / bendera)
 
