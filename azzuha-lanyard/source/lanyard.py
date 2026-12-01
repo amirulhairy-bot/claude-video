@@ -19,7 +19,6 @@ _logo = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'logo.svg'
 LOGO_PATHS = "".join(re.findall(r'<path[^>]*/>', _logo))
 
 # feature placement (strand frame)
-FEAT_V = 215.0      # start of flag / logo block, mm from the neck fold (chest level)
 
 
 def logo(x, y, h):
@@ -130,57 +129,43 @@ def tile(ns="", seed=11):
     return "".join(f'<g transform="translate(0,{off})">{b}</g>' for off in (-TILE, 0, TILE))
 
 
-# --- flag + logo block (style of the original Azzuha lanyard) ---
-FLAG_W = 21.0                 # across the strap (flag's horizontal)
-FLAG_LEN = FLAG_W / 2         # along the strap (flag height, official 1:2)
-GAP = 7.0
-LOGO_ACROSS = 15.0            # logo height, laid across the strap
-_mk = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'logo_mark.svg')).read()
-_vb = [float(x) for x in re.search(r'viewBox="([^"]+)"', _mk).group(1).split()]
-_mk_d = "".join(re.findall(r' d="([^"]+)"', _mk))
-PANEL_LEN = LOGO_ACROSS * _vb[2] / _vb[3]   # logo length along the strap
-BLOCK_LEN = FLAG_LEN + GAP + PANEL_LEN
+# --- flag + logo artwork: supplied Azzuha_lanyard.ps (Illustrator, 303 x 25mm, white art), placed on the floral ---
+PT = 25.4 / 72                 # pt -> mm
+ART_OFF = 20.0                 # art origin, mm from the neck fold (as the original flat lanyard)
+_art = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'azzuha_lanyard_art.svg')).read()
+_art_paths = re.findall(r'<path[^>]*/>', _art)
+_first_x = lambda e: float(re.search(r'd="M ([\d.]+)', e).group(1))
+ART_FLAG = "".join(e for e in _art_paths if _first_x(e) < 260)     # Jalur Gemilang + "MALAYSIA"
+ART_LOGO = "".join(e for e in _art_paths if _first_x(e) >= 260)    # big white azzuha logo
+# measured extents in the supplied file (mm along / across the strap)
+FLAG_X0, FLAG_X1 = 42.2, 72.8
+LOGO_X0, LOGO_X1 = 105.2, 254.1
+FEAT_V = ART_OFF + FLAG_X0                     # first element, mm from the fold
+FLAG_LEN = FLAG_X1 - FLAG_X0
+GAP = LOGO_X0 - FLAG_X1
+PANEL_LEN = LOGO_X1 - LOGO_X0
+FLAG_W = 14.6                                   # flag height across the strap
+LOGO_ACROSS = 20.2
+BLOCK_LEN = LOGO_X1 - FLAG_X0
+# white version of the full logo (with tagline) for the second strap, same slot as the flag
+_SMALL_W = (FLAG_X1 - FLAG_X0) / PT             # in pt
+_SMALL = re.sub(r'fill="#[0-9A-Fa-f]{6}"', 'fill="#FFFFFF"', LOGO_PATHS).replace('id="g" ', '').replace('id="k" ', '')
 
 
-def jalur_gemilang(x, y, w):
-    """Official-proportion Jalur Gemilang (1:2), upright, top-left (x,y), width w."""
-    h = w / 2; s = h / 14
-    o = [f'<g transform="translate({x:.3f},{y:.3f})">',
-         f'<rect x="-0.5" y="-0.5" width="{w+1:.3f}" height="{h+1:.3f}" fill="#FFFFFF"/>']
-    for i in range(14):
-        o.append(f'<rect y="{i*s:.4f}" width="{w:.4f}" height="{s+0.02:.4f}" fill="{"#CC0001" if i % 2 == 0 else "#FFFFFF"}"/>')
-    cw, ch = w / 2, 8 * s
-    o.append(f'<rect width="{cw:.4f}" height="{ch:.4f}" fill="#010066"/>')
-    u = ch / 8
-    cx, cy = 3.2 * u * cw / ch * 1.0 + 0.9 * u, ch / 2
-    o.append(f'<circle cx="{cx:.4f}" cy="{cy:.4f}" r="{3.0*u:.4f}" fill="#FFCC00"/>')
-    o.append(f'<circle cx="{cx+0.75*u:.4f}" cy="{cy:.4f}" r="{2.55*u:.4f}" fill="#010066"/>')
-    sx = cx + 4.9 * u
-    pts = []
-    for i in range(28):
-        a_ = -math.pi / 2 + i * math.pi / 14
-        rr = 2.35 * u if i % 2 == 0 else 1.0 * u
-        pts.append(f"{sx + rr*math.cos(a_):.4f},{cy + rr*math.sin(a_):.4f}")
-    o.append(f'<polygon points="{" ".join(pts)}" fill="#FFCC00"/></g>')
-    return "".join(o)
+def _plate(x0, x1, y0=2.0, y1=68.9, r=7):
+    return f'<rect x="{x0}" y="{y0}" width="{x1-x0}" height="{y1-y0}" rx="{r}" fill="{P["bg"]}"/>'
 
 
-def white_logo(cx, cy, rot):
-    """Azzuha mark (no tagline) in full white, laid along the strap, with a plain-olive knockout so the
-    busy floral pattern does not cut into it."""
-    sc = LOGO_ACROSS / _vb[3]
-    tf = f'translate({cx:.3f},{cy:.3f}) rotate({rot}) scale({sc:.5f}) translate({-_vb[0]-_vb[2]/2:.2f},{-_vb[1]-_vb[3]/2:.2f})'
-    L, A = PANEL_LEN + 4.0, LOGO_ACROSS + 3.0
-    return (f'<rect x="{cx-A/2:.3f}" y="{cy-L/2:.3f}" width="{A:.3f}" height="{L:.3f}" rx="2.5" fill="{P["bg"]}"/>'
-            f'<path transform="{tf}" d="{_mk_d}" fill="#FFFFFF"/>')
-
-
-def feature_block(y0, sign):
-    """Full Jalur Gemilang then the white Azzuha logo running along the strap.
-    sign=+1: viewer-left strap (logo reads top->bottom), -1: viewer-right strap (reads bottom->top)."""
-    o = [jalur_gemilang((25 - FLAG_W) / 2, y0, FLAG_W)]
-    o.append(white_logo(12.5, y0 + FLAG_LEN + GAP + PANEL_LEN / 2, 90 if sign > 0 else -90))
-    return "".join(o)
+def art_block(kind):
+    """kind 'R': flag strap, 'L': small-logo strap. Supplied art in its own coords (pt, x along, y across),
+    mapped into the strand frame so it reads like the original flat lanyard."""
+    sm_s = _SMALL_W / LOGO_W
+    sm_h = LOGO_H * sm_s
+    first = ART_FLAG if kind == "R" else (
+        f'<g transform="translate({FLAG_X0/PT:.2f},{(70.866-sm_h)/2:.2f}) scale({sm_s:.4f})">{_SMALL}</g>')
+    inner = (_plate(FLAG_X0/PT - 6, FLAG_X1/PT + 6) + first +
+             _plate(LOGO_X0/PT - 8, LOGO_X1/PT + 8) + ART_LOGO)
+    return f'<g transform="matrix(0,{PT:.6f},{-PT:.6f},0,25,{ART_OFF})">{inner}</g>'
 
 
 def strand(kind, ns=""):
@@ -189,7 +174,7 @@ def strand(kind, ns=""):
     for i in range(int(503 // TILE) + 1):
         o.append(f'<use href="#{ns}tile" y="{i*TILE}"/>')
     if kind in ("L", "R"):
-        o.append(feature_block(FEAT_V, 1 if kind == "L" else -1))
+        o.append(art_block(kind))
     return "".join(o)
 
 
