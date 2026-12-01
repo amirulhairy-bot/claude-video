@@ -139,32 +139,38 @@ ART_FLAG = "".join(e for e in _art_paths if _first_x(e) < 260)     # Jalur Gemil
 ART_LOGO = "".join(e for e in _art_paths if _first_x(e) >= 260)    # big white azzuha logo
 # measured extents in the supplied file (mm along / across the strap)
 FLAG_X0, FLAG_X1 = 42.2, 72.8
-LOGO_X0, LOGO_X1 = 105.2, 254.1
+LOGO_SCALE = 0.8                                # big logo 20% smaller than the supplied file
+_LX0, _LX1 = 105.2, 254.1                       # big logo extents in the file (mm)
+_LY0, _LY1 = 2.0, 22.2
+_LCY = (_LY0 + _LY1) / 2
+LOGO_X0 = _LX0
+LOGO_X1 = _LX0 + (_LX1 - _LX0) * LOGO_SCALE
 FEAT_V = ART_OFF + FLAG_X0                     # first element, mm from the fold
 FLAG_LEN = FLAG_X1 - FLAG_X0
 GAP = LOGO_X0 - FLAG_X1
 PANEL_LEN = LOGO_X1 - LOGO_X0
 FLAG_W = 14.6                                   # flag height across the strap
-LOGO_ACROSS = 20.2
+LOGO_ACROSS = (_LY1 - _LY0) * LOGO_SCALE
 BLOCK_LEN = LOGO_X1 - FLAG_X0
-# white version of the full logo (with tagline) for the second strap, same slot as the flag
-_SMALL_W = (FLAG_X1 - FLAG_X0) / PT             # in pt
-_SMALL = re.sub(r'fill="#[0-9A-Fa-f]{6}"', 'fill="#FFFFFF"', LOGO_PATHS).replace('id="g" ', '').replace('id="k" ', '')
+SHADOW = "#1E260A"
 
 
-def _plate(x0, x1, y0=2.0, y1=68.9, r=7):
-    return f'<rect x="{x0}" y="{y0}" width="{x1-x0}" height="{y1-y0}" rx="{r}" fill="{P["bg"]}"/>'
+def _raised(elements):
+    """White art placed straight on the floral (no plate), made to stand out:
+    dark keyline + offset drop shadow underneath, artwork on top."""
+    strip_fill = re.sub(r' fill="[^"]*"', '', elements)
+    shadow = strip_fill.replace('<path ', f'<path fill="{SHADOW}" fill-opacity=".55" ')
+    keyline = strip_fill.replace('<path ', f'<path fill="{SHADOW}" stroke="{SHADOW}" stroke-width="2.4" stroke-linejoin="round" stroke-opacity=".8" ')
+    return f'<g transform="translate(0.9,1.6)">{shadow}</g>{keyline}{elements}'
 
 
 def art_block(kind):
-    """kind 'R': flag strap, 'L': small-logo strap. Supplied art in its own coords (pt, x along, y across),
-    mapped into the strand frame so it reads like the original flat lanyard."""
-    sm_s = _SMALL_W / LOGO_W
-    sm_h = LOGO_H * sm_s
-    first = ART_FLAG if kind == "R" else (
-        f'<g transform="translate({FLAG_X0/PT:.2f},{(70.866-sm_h)/2:.2f}) scale({sm_s:.4f})">{_SMALL}</g>')
-    inner = (_plate(FLAG_X0/PT - 6, FLAG_X1/PT + 6) + first +
-             _plate(LOGO_X0/PT - 8, LOGO_X1/PT + 8) + ART_LOGO)
+    """Both straps: Jalur Gemilang + MALAYSIA, then the big white azzuha logo (80%), no background plate.
+    Supplied art in its own coords (pt, x along, y across), mapped into the strand frame."""
+    lx, ly = _LX0 / PT, _LCY / PT
+    logo_g = (f'<g transform="translate({lx:.2f},{ly:.2f}) scale({LOGO_SCALE}) translate({-lx:.2f},{-ly:.2f})">'
+              f'{_raised(ART_LOGO)}</g>')
+    inner = _raised(ART_FLAG) + logo_g
     return f'<g transform="matrix(0,{PT:.6f},{-PT:.6f},0,25,{ART_OFF})">{inner}</g>'
 
 

@@ -13,13 +13,12 @@ Tab kulit  : Logo Azzuha (TANPA tulisan "GROUP TRAVEL & TOURS") di-DEBOSS / stam
 Kuantiti   : ______ PCS
 
 DEPAN  : Corak bunga hijau zaitun (gaya chintz) + artwork putih dari fail asal
-         Azzuha_lanyard.ps (Illustrator, vektor), susun atur sama seperti lanyard lama:
-         - Tali kanan (bahagian kanan fail): Jalur Gemilang + "MALAYSIA" (31mm),
-           bermula 62mm dari lipatan tengah, kemudian logo besar azzuha (149 x 20mm)
-         - Tali kiri: logo kecil azzuha + GROUP TRAVEL & TOURS (31mm) di tempat
-           bendera, kemudian logo besar yang sama
-         - Logo & bendera atas panel hijau zaitun polos (#788340, bucu bulat)
-           supaya artwork putih tajam atas corak bunga
+         Azzuha_lanyard.ps (Illustrator, vektor), susun atur ikut lanyard lama:
+         - KEDUA-DUA tali: Jalur Gemilang + "MALAYSIA" (31mm), bermula 62mm dari
+           lipatan tengah
+         - Kemudian logo azzuha putih, dikecilkan 80% dari fail asal (119 x 16mm)
+         - Tiada panel latar: logo & bendera terus atas corak bunga, dengan garis
+           tepi gelap (#1E260A, ~0.4mm) + bayang supaya nampak timbul & tajam
          - Tiada tulisan website / nama syarikat panjang
 BELAKANG: Corak bunga penuh (tiada logo / bendera)
 

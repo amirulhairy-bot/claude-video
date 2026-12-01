@@ -140,8 +140,8 @@ def hero():
     b.append(text(px, y + 46, "Lanyard Jemaah Azzuha", 36, 800))
     b.append(f'<rect x="{px}" y="{y+70}" width="70" height="4" fill="{P["peach"]}"/>')
     rows = [("Corak", "Bunga klasik gaya chintz, hijau zaitun"),
-            ("Bendera", "Jalur Gemilang + MALAYSIA dekat leher"),
-            ("Logo", "Logo besar putih ikut fail asal, kedua-dua tali"),
+            ("Bendera", "Jalur Gemilang + MALAYSIA, tali kiri & kanan"),
+            ("Logo", "Logo putih timbul terus atas corak Raudhah"),
             ("Saiz", "25mm (lebar) × 1000mm (panjang)"),
             ("Cetakan", "Sublimation penuh, 2 belah"),
             ("Hujung", "Tab kulit PU hijau + cangkuk emas")]
@@ -219,10 +219,10 @@ def layout_sheet():
         f1, f2 = ox + 500 + sgn * FEAT_V, ox + 500 + sgn * (FEAT_V + FLAG_LEN)
         l1 = ox + 500 + sgn * (FEAT_V + FLAG_LEN + GAP)
         l2 = ox + 500 + sgn * (FEAT_V + FLAG_LEN + GAP + PANEL_LEN)
-        b.append(dim_h(min(f1, f2), max(f1, f2), fy + 32, f"{'Bendera' if sgn > 0 else 'Logo kecil'} {FLAG_LEN:.0f}mm", "#c0392b"))
+        b.append(dim_h(min(f1, f2), max(f1, f2), fy + 32, f"Bendera {FLAG_LEN:.0f}mm", "#c0392b"))
         b.append(dim_h(min(l1, l2), max(l1, l2), fy + 32, f"Logo {PANEL_LEN:.0f}mm", "#c0392b"))
         b.append(dim_h(min(ox + 500, f1), max(ox + 500, f1), fy + 40, f"{FEAT_V:.0f}mm dari tengah", "#888"))
-        b.append(T(ox + 500 + sgn * 250, fy + 50, lab + (" — BENDERA + LOGO" if sgn > 0 else " — LOGO KECIL + LOGO"), 3.6, 700, "#76963A", "middle"))
+        b.append(T(ox + 500 + sgn * 250, fy + 50, lab + " — BENDERA + LOGO", 3.6, 700, "#76963A", "middle"))
     by_ = 140
     b.append(T(ox, by_ - 8, "BAHAGIAN BELAKANG (BACK) — corak bunga penuh", 5, 700, "#222"))
     b.append(f'<g transform="translate({ox},{by_})">{strip("back")}<rect width="1000" height="25" fill="none" stroke="#999" stroke-width="0.2"/></g>')
@@ -238,12 +238,12 @@ def layout_sheet():
         b.append(f'<g transform="translate({ox},{y})"><svg width="{vl*zs:.1f}" height="{25*zs:.2f}" viewBox="{v0:.1f} 0 {vl:.1f} 25">'
                  f'<use href="#s_{kind}" transform="matrix(0,-1,1,0,0,25)"/></svg>'
                  f'<rect width="{vl*zs:.1f}" height="{25*zs:.2f}" fill="none" stroke="#999" stroke-width="0.3"/></g>')
-        b.append(T(ox, y + 25 * zs + 4.5, "Tali dengan bendera" if kind == "R" else "Tali dengan logo kecil", 3.4, 600, "#555"))
+        b.append(T(ox, y + 25 * zs + 4.5, "Tali kanan" if kind == "R" else "Tali kiri", 3.4, 600, "#555"))
     sx = 230
     specs = [("Saiz siap", "25mm × 1000mm (fail artwork ada 2mm bleed setiap sisi = 1004 × 29mm)"),
              ("Kaedah", "Sublimation, cetak penuh 2 belah (depan & belakang berbeza)"),
-             ("Bendera", f"Jalur Gemilang + MALAYSIA ({FLAG_LEN:.0f}mm) pada satu tali, {FEAT_V:.0f}mm dari lipatan; tali satu lagi logo kecil"),
-             ("Logo", f"Logo besar putih kedua-dua tali ({PANEL_LEN:.0f}×{LOGO_ACROSS:.0f}mm), ikut fail Azzuha_lanyard.ps"),
+             ("Bendera", f"Jalur Gemilang + MALAYSIA ({FLAG_LEN:.0f}mm) kedua-dua tali, {FEAT_V:.0f}mm dari lipatan tengah"),
+             ("Logo", f"Logo putih ({PANEL_LEN:.0f}×{LOGO_ACROSS:.0f}mm, 80% fail asal) terus atas corak, bayang gelap supaya timbul"),
              ("Hujung", "30mm setiap hujung masuk ke tab kulit PU hijau (#7E9435) dijahit"),
              ("Aksesori", "Cangkuk lobster besi warna emas + pemegang kad PVC"),
              ("Tab kulit", "Logo Azzuha (tanpa tulisan bawah) di-deboss tanpa warna pada tab kulit, ~17mm"),
