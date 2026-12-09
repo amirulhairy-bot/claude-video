@@ -207,6 +207,9 @@ CHIP_TEMPAH = cta_chip(CFG["chip"]["text"])
 def draw_ring(frame, t, rg):
     """Pulsing highlight ring on the product (brand white/blue)."""
     cx, cy, r = rg["x"], rg["y"], rg["r"]
+    if rg.get("track"):  # follow the tracked product path
+        tr = np.array(rg["track"])
+        cx, cy = float(np.interp(t, tr[:, 0], tr[:, 1])), float(np.interp(t, tr[:, 0], tr[:, 2]))
     fade = clamp(prog(t, rg["start"], 0.25)) * (1 - prog(t, rg["end"] - 0.25, 0.25))
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer)
