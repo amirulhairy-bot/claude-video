@@ -1,6 +1,6 @@
 # MALAM MISTERI — BRAND BIBLE v1.0
 **Tagline:** *"Setiap Malam Ada Ceritanya."*
-**Positioning:** Malaysia's cinematic horror-documentary channel. We tell the legend, show the real history and say clearly where fact ends and story begins. That honesty is the brand's edge.
+**Positioning:** Malaysia's cinematic horror and true-crime documentary channel. Two series: **KISAH SERAM** (legends, haunted places) and **KISAH JENAYAH** (real, concluded Malaysian murder/crime cases). The locked video style and the true-crime rules are in `MM_VIDEO_STYLE_TEMPLATE.md`. We tell the legend, show the real history and say clearly where fact ends and story begins. That honesty is the brand's edge.
 
 ---
 
@@ -16,7 +16,7 @@
 - Male, mature, deep, slightly raspy, measured. Talks *to* one listener ("kau") during the story and uses a formal-documentary "anda" in the fact segments.
 - Signature open: "Selamat datang ke Malam Misteri. Setiap malam... ada ceritanya."
 - Signature close: "Ini Malam Misteri. Setiap malam... ada ceritanya." (whispered last 3 words)
-- **ElevenLabs voice (proposed):** *Shahrul – Resonant Documentary Narrator* (`3wAdeKitQJn7okqCfJjb`), model `eleven_v4`. This is pending your approval after the sample. Once approved, it stays locked for every episode.
+- **ElevenLabs voice (APPROVED, locked for every episode):** *Shahrul – Resonant Documentary Narrator* (`3wAdeKitQJn7okqCfJjb`), model `eleven_v4`.
 - Baseline settings: Stability 40% · Similarity 75% · Style 40% · Speed 0.90. Adjust per section only within ±10%.
 
 ## 3. Visual identity
@@ -47,7 +47,7 @@
 6. Signature close + end screen (20s) with a safety or respect line where relevant
 
 ## 5. Content labels (on screen, top-left, 3s)
-`FAKTA` (white) · `DAKWAAN` (grey) · `LEGENDA` (yellow-grey) · `DRAMATISASI` (dark red)
+`FAKTA` (white) · `DAKWAAN` (grey) · `LEGENDA` (yellow-grey) · `DRAMATISASI` (dark red) · `LAKONAN SEMULA` (dark red, true-crime re-enactments only)
 
 ## 6. Naming convention
 `MM_E###_<ASSET>_<NNN>.<ext>` e.g. `MM_E001_SCENE_001.mp4`, `MM_E001_VOICEOVER.wav`, `MM_E001_SUBTITLES.srt`, `MM_E001_THUMBNAIL.png`, `MM_E001_FINAL.mp4`, `MM_E001_SHORT_01.mp4`
