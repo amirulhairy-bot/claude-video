@@ -1,5 +1,5 @@
 # MM_E001 EDITING PACKAGE: CapCut / DaVinci Resolve
-**Status:** VO master and subtitles are locked, and the timeline is re-timed to them. The final MP4 **does not exist yet** because it still needs the scene clips (SFX and music finals now exist; see `MM_E001_PREVIEW_MIX.mp3` for the full audio). `MM_E001_VO_SUBTITLE_PREVIEW.mp4` is only a sync check (black screen + VO + subtitles).
+**Status:** VO, subtitles, music, SFX and all 39 scene stills exist. **`MM_E001_ROUGH_CUT.mp4` (6:05, 1080p) is a complete animatic** built by `../../BRAND_ASSETS/TOOLS/mm_e001_roughcut.py`. The final MP4 is still pending: swap animated clips in for key shots, do a listen-through QA, and regrade if needed.
 
 ## Project settings
 1920×1080 · 24 fps · Rec.709 · audio 48 kHz/24-bit · export H.264 MP4, 16–20 Mbps VBR, AAC 320 kbps · `MM_E001_FINAL.mp4`
