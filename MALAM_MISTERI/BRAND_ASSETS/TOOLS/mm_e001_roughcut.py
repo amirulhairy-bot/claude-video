@@ -1,6 +1,6 @@
 """E001 rough cut / animatic: Ken Burns on the 39 scene stills, timed to the locked VO
 (scene starts = first subtitle cue of each scene), full audio mix with music ducked under VO,
-burned-in subtitles and content labels. Output: FINAL_VIDEO/MM_E001_FINAL_DRAFT.mp4 (1080p24).
+burned-in subtitles and content labels. Output: FINAL_VIDEO/MM_E001_FINAL.mp4 (1080p24).
 Run from anywhere: python3 mm_e001_roughcut.py"""
 import os, subprocess, tempfile
 EP = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", "EPISODE_001"))
@@ -104,9 +104,9 @@ def main():
     srt = f"{EP}/SUBTITLES/MM_E001_SUBTITLES.srt"
     style = "FontName=Inter,FontSize=20,PrimaryColour=&H00EAE8E6,OutlineColour=&H00000000,BackColour=&H80000000,BorderStyle=1,Outline=2,Shadow=0,MarginV=40"
     run(["ffmpeg", "-v", "error", "-y", "-i", f"{tmp}/video.mp4", "-i", f"{tmp}/mix.wav",
-         "-vf", f"{lab},subtitles={srt}:force_style='{style}'", "-c:v", "libx264", "-preset", "medium", "-crf", "20",
-         "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "256k", "-movflags", "+faststart", "-shortest",
-         f"{EP}/FINAL_VIDEO/MM_E001_FINAL_DRAFT.mp4"])
-    print("wrote", f"{EP}/FINAL_VIDEO/MM_E001_FINAL_DRAFT.mp4")
+         "-vf", f"{lab},subtitles={srt}:force_style='{style}'", "-c:v", "libx264", "-preset", "slow", "-crf", "17", "-profile:v", "high", "-g", "12", "-bf", "2",
+         "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "320k", "-ar", "48000", "-movflags", "+faststart", "-shortest",
+         f"{EP}/FINAL_VIDEO/MM_E001_FINAL.mp4"])
+    print("wrote", f"{EP}/FINAL_VIDEO/MM_E001_FINAL.mp4")
 
 if __name__ == "__main__": main()
