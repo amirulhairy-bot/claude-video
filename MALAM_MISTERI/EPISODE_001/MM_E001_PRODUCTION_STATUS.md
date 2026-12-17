@@ -1,7 +1,7 @@
 # MM_E001 PRODUCTION STATUS (updated 2026-12-17)
 
 ## ElevenLabs account
-Free tier · 10,000 credits/month · **≈5,193 used** (1,014 voice sample + 3,798 narration + 381 for 2 reference images) · **≈4,807 left**
+Free tier · 10,000 credits/month · **≈5,383 used** (1,014 voice sample + 3,798 narration + 571 for 3 images) · **≈4,617 left**
 - Speech: ~1 credit/char (eleven_v4)
 - Image (gpt-image-2.5-sunburst): ~190 credits/image (estimate; 761 for 4)
 - **Video generation: blocked on the free plan** ("video generation needs a paid plan")
@@ -24,6 +24,9 @@ Free tier · 10,000 credits/month · **≈5,193 used** (1,014 voice sample + 3,7
 | VO + subtitle sync-check video (black screen, 720p) | `FINAL_VIDEO/MM_E001_VO_SUBTITLE_PREVIEW.mp4` |
 | **Reference sheet: CHR_FAIZAL (4 views, 1280×720)** | `IMAGES/MM_E001_REF_CHR_FAIZAL.png` |
 | **Reference sheet: VEH_VW (4 views, 1280×720)** | `IMAGES/MM_E001_REF_VEH_VW.png` |
+| **Thumbnail, final (1280×720, text "JANGAN POTONG DIA", Inter Display Black)** | `THUMBNAIL/MM_E001_THUMBNAIL.png` |
+| Thumbnail base image (no text) | `THUMBNAIL/MM_E001_THUMBNAIL_BASE.png` |
+| Thumbnail compositing script (reusable) | `../BRAND_ASSETS/TOOLS/mm_thumbnail_compose.py` |
 | Storyboard, 39 scenes + continuity sheet | `STORYBOARD/MM_E001_STORYBOARD.md` |
 | Sound design plan | `SOUND_EFFECTS/MM_E001_SOUND_DESIGN.md` |
 | Editing timeline | `FINAL_VIDEO/MM_E001_EDIT_TIMELINE.md` |
@@ -35,8 +38,7 @@ Actual: **5:38 of speech, 5:48.8 master** (with 4 s sting gap + 2.5 s DRAMATISAS
 
 ## ⏳ Awaiting your approval
 1. **Listen-through QA:** the AI cannot hear audio. Please check pronunciation, especially *Titiwangsa*, *FRU* (read as letters?), *Bentong*, *Volkswagen*, *Tok... tok... tok*, *"Jangan laju, nak."* Any bad line can be regenerated alone (~50–150 credits).
-2. **Thumbnail (~190 credits):** the attempt was refused because "free generations are busy" (not charged). Retry when the queue frees up.
-3. **Next credit spend (≈4,807 left):** (a) 3 signature SFX (VW engine, sting, radio knocks), (b) the Shorts CTA line (~50), (c) key scene stills using the two reference sheets as image references (~190 each).
+2. **Next credit spend (≈4,617 left):** (a) 3 signature SFX (VW engine, sting, radio knocks), (b) the Shorts CTA line (~50), (c) key scene stills using the two reference sheets as image references (~190 each).
 
 ## 🛠️ Requires external software / paid plan
 - Image-to-video clips (39 scenes): ElevenLabs paid plan, or Kling / Runway / Veo
@@ -45,4 +47,4 @@ Actual: **5:38 of speech, 5:48.8 master** (with 4 s sting gap + 2.5 s DRAMATISAS
 - Logo wordmark: Canva/Figma with the Cinzel font
 
 ## ❌ Not yet generated
-Thumbnail, scene images, video clips, SFX, music, final MP4, Shorts MP4s.
+Scene images, video clips, SFX, music, final MP4, Shorts MP4s.

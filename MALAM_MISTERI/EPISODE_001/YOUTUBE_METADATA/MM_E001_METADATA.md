@@ -64,7 +64,7 @@ Pernah lalu Karak waktu malam? 🌫️ Pernah nampak sesuatu yang tak dapat dije
 > photorealistic cinematic movie-poster still, a faded mustard-yellow 1960s Volkswagen Beetle driving slowly away on an empty foggy Malaysian mountain highway at night, dim glowing red tail-lights, empty driver seat faintly visible through the rear window, thick fog, wet asphalt reflections, dark rainforest on both sides, deep navy and black colour palette, high contrast, single strong focal point, dramatic rim light on the car, negative space on the left for text, ultra detailed, 16:9, 1280x720
 > **Negative:** text, watermark, people, cartoon, oversaturated
 
-File: `THUMBNAIL/MM_E001_THUMBNAIL.png` (1280×720, <2 MB). **Not yet generated.**
+File: `THUMBNAIL/MM_E001_THUMBNAIL.png` (1280×720, ~1.1 MB). **Generated**: AI base image + text composited with Inter Display Black (OFL). Brand bible names Cinzel/Montserrat, but they could not be downloaded here, so swap them in Canva if you want the exact brand fonts.
 
 ## Recommended next episode
 **E002: Orang Minyak. Legenda, Panik 1960-an & Filem P. Ramlee.** This is a strong folklore + verifiable-history mix and keeps the "Fakta vs Legenda" format. Alternative: E002 Villa Nabila (urban exploration angle, with a strong trespassing and safety disclaimer).
