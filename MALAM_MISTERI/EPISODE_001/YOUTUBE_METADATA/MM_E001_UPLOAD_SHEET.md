@@ -16,7 +16,7 @@ The full description, tags and pinned comment for the main video are in `MM_E001
 ---
 ## 1. MAIN VIDEO: `FINAL_VIDEO/MM_E001_FINAL.mp4` (6:05, 1920×1080, 24 fps)
 - **Title:** Jangan Potong Volkswagen Kuning Ini di Karak... | Malam Misteri
-- **Thumbnail:** `THUMBNAIL/MM_E001_THUMBNAIL.png`
+- **Thumbnail:** `THUMBNAIL/MM_E001_THUMBNAIL.png` (A, "JANGAN POTONG DIA"). Two extra versions for YouTube **Test & Compare** (Studio → Thumbnail → Test & compare, up to 3): `MM_E001_THUMBNAIL_B.png` ("TIADA SESIAPA MEMANDU", empty seat) and `MM_E001_THUMBNAIL_C.png` ("DASHCAM TAK RAKAM", Faizal's face). YouTube picks the winner by watch time.
 - **Description, tags, pinned comment:** copy them from `MM_E001_METADATA.md`. The chapters there (0:00 / 0:43 / 1:29 / 2:19 / 3:21 / 4:38 / 5:25) match this file.
 - **End screen:** add it over the **last 20 s (5:45–6:05)** on the built-in end card. The lower half is left empty for it. Put "Subscribe" on the left and "Best for viewer" or a playlist on the right.
 - **Cards:** optional, at 1:29 linking to the Shorts once they're up.
