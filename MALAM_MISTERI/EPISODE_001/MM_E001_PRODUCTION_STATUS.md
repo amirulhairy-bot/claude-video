@@ -1,7 +1,7 @@
 # MM_E001 PRODUCTION STATUS (updated 2026-12-17)
 
-## ElevenLabs account (re-checked after the SFX run)
-- The account now reports the **Creator tier, status active**, with a new billing period: **116 of 125,618 credits used**. Earlier generations (voice, images) were made while it reported the free tier (~5,383 of 10,000 used).
+## ElevenLabs account (re-checked after the music + generic SFX run)
+- **Creator tier, active: 9,105 of 125,618 credits used** (116 before the music/SFX run, so that run cost 8,989). **≈116,500 left.** Earlier generations (voice, images) were made while it reported the free tier (~5,383 of 10,000 used).
 - Speech ~1 credit/char · image ~190 (full price; 50% MCP launch discount on the next 50) · SFX ≈5 credits/sec (discounted)
 - **Video generation is now available** (estimate, not run): ~7,919 credits per default Seedance 2.5 clip at full price, ~3,960 with the 50% discount (10 discounted slots left). 39 clips at that rate would exceed the monthly allowance, so it needs a cheaper model, shorter clips or fewer animated shots (the rest as Ken Burns stills).
 - ⚠️ Licensing: paid plans generally include a commercial licence. Confirm in the ElevenLabs terms whether assets generated **while on the free tier** (the narration, reference images and thumbnail base) are covered, or regenerate them on the paid plan before monetising.
@@ -30,6 +30,10 @@
 | **SFX: logo sting (edited: reversed swell + T2 hit), 4.94 s WAV** | `SOUND_EFFECTS/MM_E001_SFX_006_STING.wav` |
 | **SFX: 3 radio knocks (edited from T3), 3.6 s WAV** | `SOUND_EFFECTS/MM_E001_SFX_014_KNOCK_RADIO.wav` |
 | All 12 raw SFX takes | `SOUND_EFFECTS/TAKES/` |
+| **15 generic SFX finals (WAV, 1 take each)** + raw MP3s | `SOUND_EFFECTS/MM_E001_SFX_0XX_*.wav`, `SOUND_EFFECTS/RAW/` |
+| **SFX 018 whisper line (built from the VO, no credits)** | `SOUND_EFFECTS/MM_E001_SFX_018_WHISPER_LINE.wav` |
+| **Music: dread bed 3:00 (T1), climax 1:15 (T3), outro 0:40 (T1), WAV** | `MUSIC/MM_E001_MUSIC_0X_*.wav` (all 12 takes in `MUSIC/TAKES/`) |
+| **Full audio preview mix: VO + music (ducked) + SFX, −14.8 LUFS, 5:48.8** | `FINAL_VIDEO/MM_E001_PREVIEW_MIX.mp3` |
 | VO + SFX placement preview (−15.7 LUFS) | `SOUND_EFFECTS/MM_E001_VO_SFX_PREVIEW.mp3` |
 | Storyboard, 39 scenes + continuity sheet | `STORYBOARD/MM_E001_STORYBOARD.md` |
 | Sound design plan | `SOUND_EFFECTS/MM_E001_SOUND_DESIGN.md` |
@@ -42,8 +46,8 @@ Actual: **5:38 of speech, 5:48.8 master** (with 4 s sting gap + 2.5 s DRAMATISAS
 
 ## ⏳ Awaiting your approval
 1. **Listen-through QA:** the AI cannot hear audio. Please check pronunciation, especially *Titiwangsa*, *FRU* (read as letters?), *Bentong*, *Volkswagen*, *Tok... tok... tok*, *"Jangan laju, nak."* Any bad line can be regenerated alone (~50–150 credits).
-2. **Listen-check the 3 SFX** in the preview mix (the AI checked them by waveform analysis only).
-3. **Next spend (budget now ≈125k):** the remaining 16 generic SFX (≈5/sec), music bed (3 cues), the Shorts CTA line, scene stills with the reference sheets, and a decision on the video-clip strategy.
+2. **Listen-check the SFX and music** (`FINAL_VIDEO/MM_E001_PREVIEW_MIX.mp3`, plus the alternative music takes in `MUSIC/TAKES/`). The AI picked by analysis only. Flagged: SFX 011 (two clicks?) and SFX 015 (blast ≈1 s).
+3. **Next spend (budget ≈116k):** the Shorts CTA line (~60), scene stills with the reference sheets (39 × ~95–190), and a decision on the video-clip strategy.
 
 ## 🛠️ Requires external software / paid plan
 - Image-to-video clips (39 scenes): ElevenLabs paid plan, or Kling / Runway / Veo
@@ -52,4 +56,4 @@ Actual: **5:38 of speech, 5:48.8 master** (with 4 s sting gap + 2.5 s DRAMATISAS
 - Logo wordmark: Canva/Figma with the Cinzel font
 
 ## ❌ Not yet generated
-Scene images, video clips, 16 generic SFX, music, final MP4, Shorts MP4s.
+Scene images, video clips, Shorts CTA line, final MP4, Shorts MP4s.

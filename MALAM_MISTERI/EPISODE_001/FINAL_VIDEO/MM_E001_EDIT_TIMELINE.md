@@ -1,5 +1,5 @@
 # MM_E001 EDITING PACKAGE: CapCut / DaVinci Resolve
-**Status:** VO master and subtitles are locked, and the timeline is re-timed to them. The final MP4 **does not exist yet** because it still needs the scene clips, SFX and music. `MM_E001_VO_SUBTITLE_PREVIEW.mp4` is only a sync check (black screen + VO + subtitles).
+**Status:** VO master and subtitles are locked, and the timeline is re-timed to them. The final MP4 **does not exist yet** because it still needs the scene clips (SFX and music finals now exist; see `MM_E001_PREVIEW_MIX.mp3` for the full audio). `MM_E001_VO_SUBTITLE_PREVIEW.mp4` is only a sync check (black screen + VO + subtitles).
 
 ## Project settings
 1920×1080 · 24 fps · Rec.709 · audio 48 kHz/24-bit · export H.264 MP4, 16–20 Mbps VBR, AAC 320 kbps · `MM_E001_FINAL.mp4`
