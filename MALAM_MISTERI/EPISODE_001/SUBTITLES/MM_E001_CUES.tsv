@@ -1,0 +1,86 @@
+# section	start	end	text   (times relative to section file; 01/03-06 = ElevenLabs word timestamps, 02 = silence-aligned)
+01_HOOK	0.08	2.60	Pukul dua, empat puluh tujuh pagi.
+01_HOOK	2.88	5.84	Lebuhraya Karak. Kilometer tiga puluh.
+01_HOOK	6.16	8.80	Kabus turun... macam tirai.
+01_HOOK	9.12	11.44	Lampu jalan sudah lama hilang di belakang.
+01_HOOK	12.00	14.84	Dan di lorong kanan... ada sebuah kereta.
+01_HOOK	15.12	18.12	Kecil. Bulat. Berwarna kuning.
+01_HOOK	18.40	23.20	Sebuah Volkswagen lama... yang bergerak terlalu perlahan untuk lorong laju.
+01_HOOK	23.52	28.90	Orang kata, kalau kau jumpa kereta ini... jangan sesekali cuba memotongnya.
+01_HOOK	30.00	33.44	Malam itu... ada seorang lelaki yang tak percaya.
+01_HOOK	34.16	36.08	Selamat datang ke Malam Misteri.
+01_HOOK	36.64	39.28	Setiap malam... ada ceritanya.
+02_BACKGROUND	0.10	5.66	Lebuhraya Kuala Lumpur–Karak dibuka kepada lalu lintas pada akhir tahun tujuh puluhan.
+02_BACKGROUND	6.10	10.80	Ia menghubungkan Kuala Lumpur ke Pahang, merentasi Banjaran Titiwangsa.
+02_BACKGROUND	11.44	16.01	Di Genting Sempah, terbinanya terowong lebuh raya yang pertama di Malaysia.
+02_BACKGROUND	16.56	21.03	Jalannya berliku. Berbukit. Dikelilingi hutan tebal.
+02_BACKGROUND	21.59	25.27	Dan pada waktu malam... gelapnya lain macam.
+02_BACKGROUND	26.04	29.60	Lebuh raya ini juga pernah menyaksikan tragedi sebenar.
+02_BACKGROUND	30.21	36.70	Pada 28 Februari 1990, berhampiran kilometer 31,
+02_BACKGROUND	36.70	42.48	satu nahas melibatkan bas, lori tangki dan kenderaan FRU meragut 17 nyawa.
+02_BACKGROUND	42.92	45.53	Sebelas daripadanya anggota polis.
+02_BACKGROUND	46.12	49.75	Dan entah sejak bila... lahirlah satu cerita.
+02_BACKGROUND	50.27	54.40	Sebuah Volkswagen kuning. Muncul hanya pada waktu malam.
+02_BACKGROUND	54.79	59.38	Menghalang lorong. Bila dipotong... ia muncul semula di hadapan.
+02_BACKGROUND	60.03	63.87	Ada yang kata ia roh. Ada yang kata ia jin.
+02_BACKGROUND	64.30	67.38	Ada yang kata... ia cuma cerita orang mengantuk.
+02_BACKGROUND	67.98	71.60	Pada tahun 2015, polis daerah Bentong menafikan
+02_BACKGROUND	71.60	75.24	pernah menerima laporan kemalangan akibat gangguan hantu.
+02_BACKGROUND	75.65	80.82	Menurut mereka, punca sebenar ialah pemanduan laju, dan jalan yang berliku.
+02_BACKGROUND	81.41	84.40	Tapi legenda... tak pernah tunggu kebenaran.
+02_BACKGROUND	85.01	88.41	Kisah yang anda dengar selepas ini ialah dramatisasi.
+02_BACKGROUND	88.81	90.23	Wataknya rekaan.
+02_BACKGROUND	90.70	93.60	Tapi jalannya... jalan itu benar.
+03_SUSPENSE	0.00	4.72	Namanya Faizal. Tiga puluh empat tahun. Pemandu syarikat logistik.
+03_SUSPENSE	5.04	9.80	Malam itu, dia memandu seorang diri dari Kuala Lumpur ke Kuantan.
+03_SUSPENSE	10.08	15.00	Isterinya, Aina, baru telefon. Anak mereka demam panas.
+03_SUSPENSE	15.28	19.56	Faizal tekan minyak. Seratus. Seratus dua puluh.
+03_SUSPENSE	19.84	24.56	Radio mula berdesir. Lagu hilang... diganti bunyi statik.
+03_SUSPENSE	25.12	31.04	Dan di hadapan, di lorong kanan... dua lampu belakang. Merah. Malap.
+03_SUSPENSE	31.28	34.52	Sebuah Volkswagen Beetle. Kuning pudar.
+03_SUSPENSE	34.72	37.88	Bergerak tak sampai enam puluh kilometer sejam.
+03_SUSPENSE	38.16	42.16	Faizal kelip lampu tinggi. Sekali. Dua kali.
+03_SUSPENSE	42.40	44.56	Kereta itu tak bergerak ke tepi.
+03_SUSPENSE	44.80	47.52	Faizal tak nampak sesiapa di tempat pemandu.
+03_SUSPENSE	47.84	50.76	Mungkin orangnya rendah, fikir Faizal.
+03_SUSPENSE	51.04	55.56	Dia hilang sabar. Dia masuk lorong kiri... dan memotong.
+03_SUSPENSE	55.84	57.64	Sekilas, dia menoleh.
+03_SUSPENSE	57.92	60.80	Tempat duduk pemandu itu... kosong.
+04_CLIMAX	0.00	4.56	Jantung Faizal berdegup kencang. Dia pandang cermin belakang.
+04_CLIMAX	4.88	9.36	Jalan di belakang... gelap. Kosong. Tiada lampu.
+04_CLIMAX	10.00	14.80	Dia hembus nafas. Mungkin dia penat. Mungkin dia salah nampak.
+04_CLIMAX	15.44	18.04	Satu selekoh. Dua selekoh.
+04_CLIMAX	18.32	22.64	Dan di hadapannya... dua lampu merah malap itu muncul semula.
+04_CLIMAX	23.12	28.32	Volkswagen kuning yang sama. Di lorong yang sama. Pada kelajuan yang sama.
+04_CLIMAX	28.80	30.96	Tangan Faizal menggigil di stereng.
+04_CLIMAX	31.44	35.84	Radio tiba-tiba hidup sendiri. Bukan lagu. Bukan statik.
+04_CLIMAX	36.24	41.12	Bunyi ketukan. Perlahan. Tok... tok... tok...
+04_CLIMAX	41.20	43.12	Faizal tekan hon panjang-panjang.
+04_CLIMAX	43.52	46.96	Volkswagen itu berhenti. Mengejut. Di tengah lorong.
+04_CLIMAX	47.36	52.88	Faizal tekan brek sekuat hati. Tayar menjerit. Keretanya berpusing separuh...
+04_CLIMAX	52.95	54.32	Lalu... senyap.
+04_CLIMAX	54.80	58.48	Bila dia buka mata... Volkswagen itu sudah tiada.
+04_CLIMAX	58.72	60.84	Yang ada cuma kabus.
+04_CLIMAX	61.12	64.56	Dan seratus meter di hadapan, selepas selekoh...
+04_CLIMAX	64.64	67.84	sebuah lori balak terbalik, melintang di tengah jalan.
+04_CLIMAX	68.16	70.40	Tanpa lampu. Tanpa amaran.
+04_CLIMAX	70.64	75.04	Kalau Faizal tak berhenti tadi... keretanya akan terus merempuh.
+05_TWIST	0.00	5.44	Pukul empat pagi, Faizal sampai di hentian rehat. Masih menggigil.
+05_TWIST	6.08	10.64	Dia buka rakaman kamera papan pemuka. Dia mahu tunjuk pada Aina.
+05_TWIST	11.36	14.32	Jalan. Kabus. Lampu kereta.
+05_TWIST	14.96	19.32	Tapi... tiada Volkswagen kuning. Langsung tiada.
+05_TWIST	19.68	23.76	Dalam rakaman itu, keretanya memotong... ruang kosong.
+05_TWIST	24.24	26.16	Mengekori... ruang kosong.
+05_TWIST	26.64	29.92	Dan berhenti mengejut... di hadapan ruang kosong.
+05_TWIST	30.56	32.36	Cuma satu yang terakam.
+05_TWIST	32.64	35.60	Tepat sebelum brek ditekan... satu bunyi.
+05_TWIST	36.16	40.68	Enjin lama. Tersekat-sekat. Macam enjin Volkswagen tua.
+05_TWIST	40.96	43.36	Dan satu suara... berbisik.
+05_TWIST	43.83	45.36	"Jangan laju, nak."
+06_ENDING	0.00	4.64	Sampai hari ini, Faizal tak pernah lagi memotong kereta di Karak.
+06_ENDING	4.72	9.36	Kalau satu malam nanti, kau jumpa Volkswagen kuning menghalang jalan...
+06_ENDING	9.44	10.36	jangan marah.
+06_ENDING	10.64	13.36	Mungkin dia bukan nak mencelakakan kau.
+06_ENDING	13.68	18.64	Mungkin... dia satu-satunya yang tahu apa yang menunggu di selekoh seterusnya.
+06_ENDING	19.36	21.04	Ini Malam Misteri.
+06_ENDING	21.36	24.00	Setiap malam... ada ceritanya.

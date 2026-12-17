@@ -1,5 +1,5 @@
 # MM_E001 STORYBOARD: 1920×1080 · 16:9 · 24 fps · ~5:56 incl. sting and end card
-Timings are estimated from the measured voice rate (Hook sample: 507 chars = 39.2 s, so about 0.0775 s/char). **Re-time after the final VO is locked.**
+Timings are estimated from the measured voice rate (Hook sample: 507 chars = 39.2 s, so about 0.0775 s/char). **VO is now locked.** Use the actual section starts: Hook 0:00 · sting gap 0:39 · Background 0:43 · Suspense 2:19 · Climax 3:22 · Twist 4:38 · Ending 5:25 · end card 5:49. Scene times below shift by section accordingly, and the SRT gives exact line cues.
 
 ## A. GLOBAL STYLE PREFIX (paste before every image prompt)
 > photorealistic cinematic film still, Malaysian night, shot on ARRI Alexa, anamorphic 35mm lens, deep navy and charcoal shadows, sodium-orange practical light, thick mountain fog, wet asphalt reflections, subtle dark-red accent, film grain, high dynamic range, moody horror documentary, 16:9

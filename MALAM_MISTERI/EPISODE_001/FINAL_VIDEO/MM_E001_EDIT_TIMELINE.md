@@ -1,5 +1,5 @@
 # MM_E001 EDITING PACKAGE: CapCut / DaVinci Resolve
-**Status:** Timeline plan ready. The final MP4 **does not exist yet**; it needs VO, clips and SFX first.
+**Status:** VO master and subtitles are locked, and the timeline is re-timed to them. The final MP4 **does not exist yet** because it still needs the scene clips, SFX and music. `MM_E001_VO_SUBTITLE_PREVIEW.mp4` is only a sync check (black screen + VO + subtitles).
 
 ## Project settings
 1920×1080 · 24 fps · Rec.709 · audio 48 kHz/24-bit · export H.264 MP4, 16–20 Mbps VBR, AAC 320 kbps · `MM_E001_FINAL.mp4`
@@ -17,18 +17,21 @@
 | A3–A4 | SFX (per `SOUND_EFFECTS/MM_E001_SOUND_DESIGN.md`) |
 | A5 | Ambience loops (wind, crickets, rain) |
 
-## Section markers (re-time to the final VO)
-| Marker | Est. TC | Notes |
-|---|---|---|
-| HOOK | 00:00:00 | measured 39.2 s, no logo until 0:35 |
-| STING | 00:00:35 | 3–5 s logo |
-| BACKGROUND | 00:00:42 | ~95 s; FAKTA labels; memorial shot 012 fully desaturated |
-| DRAMATISASI CARD | 00:02:02 | hard cut to black |
-| SUSPENSE | 00:02:14 | ~58 s |
-| CLIMAX | 00:03:14 | ~74 s; silence at 3:14 and 4:18 |
-| TWIST | 00:04:47 | ~40 s |
-| ENDING | 00:05:20 | ~26 s |
-| END SCREEN | 00:05:46 | 20 s end-screen elements (subscribe + 2 videos) |
+## Section markers (ACTUAL, from VOICEOVER/MM_E001_VOICEOVER.wav)
+| Marker | Master TC | Length | Notes |
+|---|---|---|---|
+| HOOK | 00:00:00.00 | 39.2 s | no logo until VO ends |
+| STING (gap) | 00:00:39.24 | 4.0 s | logo sting sits in the VO gap |
+| BACKGROUND | 00:00:43.24 | 93.7 s | FAKTA labels; memorial shot 012 fully desaturated |
+| DRAMATISASI CARD (gap) | 00:02:16.96 | 2.5 s | card appears under "Kisah... dramatisasi" (≈2:11) and holds through the gap |
+| SUSPENSE | 00:02:19.46 | 60.8 s | |
+| CLIMAX | 00:03:21.72 | 75.0 s | key silence after "Lalu... senyap" ≈ 4:16 |
+| TWIST | 00:04:38.22 | 45.3 s | whisper "Jangan laju, nak" ≈ 5:22 |
+| ENDING | 00:05:25.04 | 24.0 s | |
+| VO END | 00:05:48.76 | | |
+| END SCREEN | 00:05:49 | 20 s | total runtime ≈ 6:09 |
+
+Exact per-line timings: `SUBTITLES/MM_E001_SUBTITLES.srt` (85 cues). Section start offsets: `VOICEOVER/MM_E001_VO_OFFSETS.json`.
 
 ## Transitions & grade
 - Default: straight cuts or 12-frame cross-dissolve. Use dip-to-black only at section changes.

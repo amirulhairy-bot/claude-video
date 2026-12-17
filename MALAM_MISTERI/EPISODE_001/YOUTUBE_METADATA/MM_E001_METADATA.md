@@ -15,12 +15,12 @@ Dalam episod pertama MALAM MISTERI, kita menyelusuri legenda bandar paling terke
 
 ⏱️ BAB
 0:00 Pukul 2:47 pagi
-0:42 Sejarah Lebuhraya Karak
-1:30 Legenda Volkswagen Kuning
-2:14 Kisah Faizal (Dramatisasi)
-3:14 Selekoh Seterusnya
-4:47 Rakaman Kamera
-5:20 Penutup
+0:43 Sejarah Lebuhraya Karak
+1:29 Legenda Volkswagen Kuning
+2:19 Kisah Faizal (Dramatisasi)
+3:21 Selekoh Seterusnya
+4:38 Rakaman Kamera
+5:25 Penutup
 
 📚 SUMBER
 • Berita Harian (2015) – Tiada kesudahan misteri Volkswagen kuning di Karak
@@ -36,7 +36,7 @@ Dalam episod pertama MALAM MISTERI, kita menyelusuri legenda bandar paling terke
 
 #MalamMisteri #LebuhrayaKarak #VolkswagenKuning #KisahSeram #CeritaSeramMalaysia
 ```
-*(Chapter timestamps must be re-timed after the final edit.)*
+*(Chapters are timed to the locked VO master. Re-check only if the edit adds or removes time.)*
 
 ## Search keywords
 volkswagen kuning karak, misteri lebuhraya karak, hantu karak highway, cerita seram malaysia, kisah seram lebuh raya, yellow volkswagen karak, karak highway ghost, legenda bandar malaysia, kisah misteri malaysia, cerita hantu kereta
