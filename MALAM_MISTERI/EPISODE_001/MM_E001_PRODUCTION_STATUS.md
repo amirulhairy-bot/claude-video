@@ -40,6 +40,7 @@
 | Rough-cut build script (scene start times live here; it also drops in the hero clips) | `../BRAND_ASSETS/TOOLS/mm_e001_roughcut.py` |
 | **6 hero video clips** (Seedance 2.5 image-to-video, 5.06 s, 720p24, 1 take each, started from the approved stills): 005 VW reveal, 024 overtake, 025 empty seat, 030 brake lights, 031 skid, 038 VW fades into fog | `VIDEO_CLIPS/MM_E001_CLIP_0XX.mp4` |
 | **FINAL DRAFT, 6:05, 1080p24, −14.9 LUFS**: the rough cut with the 6 clips cut in (clips slowed by up to 1.3× to fill their scene; 005/025/030/031 open on the still, and 038 holds on the empty fog after the car vanishes; the clips' own AI audio is stripped) | `FINAL_VIDEO/MM_E001_FINAL_DRAFT.mp4` |
+| **3 Shorts, 1080×1920: 01 Hook 47 s · 02 Empty seat 56 s · 03 Dashcam twist 82 s, −14 LUFS** (no credits used) | `SHORTS/MM_E001_SHORT_0X.mp4`, script `../BRAND_ASSETS/TOOLS/mm_e001_shorts.py` |
 | **Shorts CTA VO "Kisah penuh... di Malam Misteri. Tonton sekarang." (5.6 s)** | `SHORTS/MM_E001_SHORTS_CTA_VO.mp3` |
 | VO + SFX placement preview (−15.7 LUFS) | `SOUND_EFFECTS/MM_E001_VO_SFX_PREVIEW.mp3` |
 | Storyboard, 39 scenes + continuity sheet | `STORYBOARD/MM_E001_STORYBOARD.md` |
@@ -70,4 +71,4 @@ Actual: **5:38 of speech, 5:48.8 master** (with 4 s sting gap + 2.5 s DRAMATISAS
 - Logo wordmark: Canva/Figma with the Cinzel font
 
 ## ❌ Not yet generated
-Shorts MP4s (the plan, VO and CTA all exist and can be cut from the final draft). Upload-ready master: needs your listen-through sign-off on the final draft.
+Nothing new to generate. Upload-ready master and Shorts need your listen-through sign-off (Shorts are cut from the final draft, so any fix there needs a re-cut, which costs no credits).

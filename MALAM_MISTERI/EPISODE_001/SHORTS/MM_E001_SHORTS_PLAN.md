@@ -1,4 +1,19 @@
 # MM_E001 SHORTS PLAN: 3 × 1080×1920 (9:16)
+**✅ CUT (2026-12-17):**
+- `MM_E001_SHORT_01.mp4` (47.2 s, −14.6 LUFS)
+- `MM_E001_SHORT_02.mp4` (56.2 s, −14.1 LUFS)
+- `MM_E001_SHORT_03.mp4` (82.1 s, −14.6 LUFS)
+
+They are built by `../../BRAND_ASSETS/TOOLS/mm_e001_shorts.py` from the final draft's clean picture and mix. Layout:
+- a blurred full-bleed background with a centre-square crop of the picture;
+- the "MALAM MISTERI" tag on top and 2–3-word captions below the picture, with keywords in gold;
+- an opener title for the first 2.4 s, a DRAMATISASI tag on Shorts 2 and 3, and a "TONTON KISAH PENUH" CTA card at the end.
+
+Differences from the plan below:
+- Captions are set in Inter Display Black (Montserrat isn't installed) and sit below the picture, not at 60% height.
+- Short 2 drops Climax lines 2–5 to stay under 1 minute.
+- Short 3 runs 82 s (Shorts allow up to 3 min) so the lorry payoff and the dashcam twist both stay in; to get under 60 s, cut the "Dalam rakaman itu..." block.
+
 **Voice strategy (saves credits):** cut Shorts from the main VO master. Only the CTA line (≈60 chars) needs a new generation.
 CTA line (generate once, reuse in all 3): **"Kisah penuh... di Malam Misteri. Tonton sekarang."**
 Subtitles: Montserrat ExtraBold 80–90px, 2–4 words per caption, centred at 60% height, white with yellow (#C9A227) keyword highlight.
