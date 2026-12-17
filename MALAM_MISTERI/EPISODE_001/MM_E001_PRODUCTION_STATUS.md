@@ -42,4 +42,4 @@ Actual: **5:38 of speech, 5:48.8 master** (with 4 s sting gap + 2.5 s DRAMATISAS
 - Logo wordmark: Canva/Figma with the Cinzel font
 
 ## ❌ Not yet generated
-Scene images, video clips, SFX, music, thumbnail, full SRT, final MP4, Shorts MP4s.
+Scene images, video clips, SFX, music, thumbnail, final MP4, Shorts MP4s.
