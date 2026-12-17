@@ -1,5 +1,17 @@
 # MM_E001 SOUND DESIGN PLAN
-Status: **NOT YET GENERATED.** These are prompts for ElevenLabs Sound Effects (or a licensed library). Each is 1–3 s unless noted, which keeps credits low.
+Status: **3 signature SFX GENERATED** (ElevenLabs Sound Effects v3, 4 takes each, all takes in `TAKES/`). The other 16 are still prompts: use a licensed library or generate later.
+
+## ✅ Generated signature SFX (finals: 48 kHz / 24-bit WAV)
+| Final file | Built from | Notes | Timeline placement (master TC) |
+|---|---|---|---|
+| `MM_E001_SFX_004_VW_ENGINE.wav` (10.0 s, peak −3 dBFS) | Take T1 (strongest low end + putter rhythm of the 4) | 0.5 s fade-in, 1.5 s fade-out | Hook under "Kecil. Bulat. Berwarna kuning" from 0:14.0 at −16 dB; Twist "Enjin lama. Tersekat-sekat" from 5:13.8 (first 6 s) at −14 dB; also scenes 005, 021, 038 |
+| `MM_E001_SFX_006_STING.wav` (4.94 s, peak −1 dBFS) | **Edited**: reversed decay tail of T4 as a swell + hit of T2 | All 4 raw takes hit at 0 s with no lead-in, so the "reversed whisper into hit" was built locally. The hit lands at 1.94 s. | Start at 0:38.0 so the hit lands at ≈0:39.9 in the VO gap after the Hook; reuse on the end card |
+| `MM_E001_SFX_014_KNOCK_RADIO.wav` (3.6 s, peak −3 dBFS) | **Edited**: 3 single knocks sliced from T3 over a looped static bed from T3 | No raw take had 3 slow knocks (T1 = 3 fast; T2–T4 = 4–5 double-taps). Knocks are at 0.45 / 1.35 / 2.25 s. | Start at 4:00.23 so the knocks sit under the whispered "Tok... tok... tok..." (Climax) at −8 dB |
+
+Rebuild script: `../../BRAND_ASSETS/TOOLS/mm_e001_sfx_build.py`. Context check: `MM_E001_VO_SFX_PREVIEW.mp3` (VO master + these 3 SFX at the placements above, −15.7 LUFS). **This is a placement preview, not the final mix.**
+
+## Original plan
+These are prompts for ElevenLabs Sound Effects (or a licensed library). Each is 1–3 s unless noted, which keeps credits low.
 
 ## Mix hierarchy (target loudness)
 | Layer | Level | Notes |
@@ -39,5 +51,8 @@ Status: **NOT YET GENERATED.** These are prompts for ElevenLabs Sound Effects (o
 | MM_E001_MUSIC_02_CLIMAX.mp3 | rising horror tension, pulsing low strings, building to a stop, cinematic | 1:15 |
 | MM_E001_MUSIC_03_OUTRO.mp3 | melancholic soft piano and pad, haunting, sparse | 0:40 |
 
-## Credit estimate (free tier = 10,000/month)
+## Credit note
+Actual cost of the 3 signature SFX × 4 takes: **≈116 credits** (sound effects are discounted 50% via MCP), so generating the remaining 16 SFX this way is affordable (≈5 credits/sec of audio).
+
+## Original credit estimate (free tier = 10,000/month)
 SFX are billed per generation length. Roughly 19 SFX × ~100–200 credits = **2,000–4,000 credits**, which competes with narration (about 4,300). On the free plan, use free/licensed SFX libraries (e.g. Pixabay SFX, YouTube Audio Library) for the generic sounds (rain, wind, crickets, horn, skid) and generate only the signature sounds with ElevenLabs: **004 VW engine, 006 sting, 014 radio knocks**.
