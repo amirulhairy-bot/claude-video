@@ -1,6 +1,6 @@
 """E001 rough cut / animatic: Ken Burns on the 39 scene stills, timed to the locked VO
 (scene starts = first subtitle cue of each scene), full audio mix with music ducked under VO,
-burned-in subtitles and content labels. Output: FINAL_VIDEO/MM_E001_ROUGH_CUT.mp4 (1080p24).
+burned-in subtitles and content labels. Output: FINAL_VIDEO/MM_E001_FINAL_DRAFT.mp4 (1080p24).
 Run from anywhere: python3 mm_e001_roughcut.py"""
 import os, subprocess, tempfile
 EP = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", "EPISODE_001"))
@@ -21,7 +21,35 @@ FONT = "/usr/share/fonts/opentype/inter/Inter-Bold.otf"
 
 def run(cmd): subprocess.run(cmd, check=True)
 
+VC = f"{EP}/VIDEO_CLIPS"
+CLIPS = {"005", "024", "025", "030", "031", "038"}   # AI image-to-video hero clips
+HOLD_AFTER = {"038"}   # hold the clip's last frame after it (others: hold the still before it)
+
+def probe(f): return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f], capture_output=True, text=True).stdout)
+
+def hero(n, dur, out):
+    src = f"{VC}/MM_E001_CLIP_{n}.mp4"; L = probe(src) - 0.05
+    k = min(max(dur / L, 1.0), 1.3); used = min(dur, L * k); rest = round(dur - used, 3)
+    base = f"{os.path.dirname(out)}/{n}"
+    run(["ffmpeg", "-v", "error", "-y", "-i", src, "-an", "-vf", f"setpts=PTS*{k},scale=1920:1080:flags=lanczos,fps=24,format=yuv420p",
+         "-t", f"{used}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", f"{base}_m.mp4"])
+    parts = [f"{base}_m.mp4"]
+    if rest > 0.04:
+        fr = round(rest * 24)
+        if n in HOLD_AFTER:
+            run(["ffmpeg", "-v", "error", "-y", "-sseof", "-0.1", "-i", src, "-frames:v", "1", "-update", "1", f"{base}_last.png"])
+            vf = (f"scale=3840:2160:flags=lanczos,zoompan=z='1+0.06*on/{fr}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={fr}:s=1920x1080:fps=24,format=yuv420p")
+            run(["ffmpeg", "-v", "error", "-y", "-i", f"{base}_last.png", "-vf", vf, "-frames:v", str(fr), "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", f"{base}_h.mp4"])
+            parts = parts + [f"{base}_h.mp4"]
+        else:
+            run(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-i", f"{SC}/MM_E001_SC_{n}.png", "-frames:v", str(fr), "-r", "24",
+                 "-vf", "scale=1920:1080:flags=lanczos,format=yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", f"{base}_h.mp4"])
+            parts = [f"{base}_h.mp4"] + parts
+    open(f"{base}_l.txt", "w").write("\n".join(f"file '{x}'" for x in parts))
+    run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", f"{base}_l.txt", "-c", "copy", out])
+
 def clip(n, dur, out):
+    if n in CLIPS and os.path.exists(f"{VC}/MM_E001_CLIP_{n}.mp4"): return hero(n, dur, out)
     src = f"{SC}/MM_E001_SC_{n}.png"; fr = round(dur * 24)
     if n in STATIC:
         vf = f"scale=1920:1080,format=yuv420p,fade=in:0:12,fade=out:{max(fr-12,0)}:12"
@@ -78,7 +106,7 @@ def main():
     run(["ffmpeg", "-v", "error", "-y", "-i", f"{tmp}/video.mp4", "-i", f"{tmp}/mix.wav",
          "-vf", f"{lab},subtitles={srt}:force_style='{style}'", "-c:v", "libx264", "-preset", "medium", "-crf", "20",
          "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "256k", "-movflags", "+faststart", "-shortest",
-         f"{EP}/FINAL_VIDEO/MM_E001_ROUGH_CUT.mp4"])
-    print("wrote", f"{EP}/FINAL_VIDEO/MM_E001_ROUGH_CUT.mp4")
+         f"{EP}/FINAL_VIDEO/MM_E001_FINAL_DRAFT.mp4"])
+    print("wrote", f"{EP}/FINAL_VIDEO/MM_E001_FINAL_DRAFT.mp4")
 
 if __name__ == "__main__": main()
