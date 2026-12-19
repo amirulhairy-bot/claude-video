@@ -1,7 +1,7 @@
 # MM_E002: Research report and legal check
 **Series:** KISAH JENAYAH #1
 **Case:** The killing of Kim Jong-nam at KLIA2, 13 February 2017
-**Working title:** RACUN DI KLIA2: 15 Minit Terakhir Kim Jong-nam
+**Title:** RACUN DI KLIA2: Pembunuhan Kim Jong-nam ("15 Minit" dropped: sources disagree on the time of death)
 **Status:** RESEARCH, waiting for the owner to approve the case and angle (per MM_VIDEO_STYLE_TEMPLATE §5) before scripting.
 
 > Labels: **FAKTA** = from court records, official statements or established media. **DAKWAAN** = a claim or determination by one party, not proven in a Malaysian court. **[PERLU SAHKAN]** = must be checked against a primary source before scripting.
@@ -22,13 +22,13 @@ Kim Jong-nam, the half-brother of North Korean leader Kim Jong-un, was attacked 
 | 3 Mar 2017 | Ri Jong Chol (North Korean) was released for **lack of evidence** and deported. | Al Jazeera; The Star 4/3/2017; VOA |
 | 7 Mar 2017 | North Korea barred Malaysians from leaving North Korea; Malaysia replied with a matching ban on North Koreans. | NPR; NBC; RFA |
 | 30 Mar 2017 | The body was released to North Korea under a deal. 9 Malaysians came home from Pyongyang. Najib's statement did not name the deceased. | Al Jazeera; NPR; RFA; Japan Times |
-| 2 Oct 2017 | The trial began at the Shah Alam High Court. | [PERLU SAHKAN] |
-| 16 Aug 2018 | Judge Azmi Ariffin found a prima facie case and called both women to enter their defence. | [PERLU SAHKAN, The Star/Bernama] |
+| 2 Oct 2017 | The trial began at the Shah Alam High Court; the pathologist testified the cause was acute VX poisoning (3 Oct). | The Week; Malay Mail 3/10/2017 |
+| 16 Aug 2018 | Judge Azmi Ariffin found a prima facie case (common intention with four people still at large) and called both women to enter their defence. | The Star; FMT; Al Jazeera 16/8/2018 |
 | 22 Feb / 6 Mar 2018 | **The US government** determined under the CBW Act 1991 that the North Korean government used VX to assassinate Kim Jong-nam, and imposed sanctions. | CBS; NBC; PBS Frontline; Al Jazeera |
 | 11 Mar 2019 | The prosecution withdrew the charge against Siti Aisyah without giving a reason (s.254(1) CPC). The court granted a **discharge not amounting to an acquittal (DNAA)**. She returned to Jakarta that day. She later filed, and then withdrew, an appeal for a full acquittal. | The Star; Borneo Post; FMT; Malaysiakini 467387, 495780 |
 | 1 Apr 2019 | Doan Thi Huong pleaded guilty to a lesser charge: **voluntarily causing hurt by dangerous weapons or means (s.324 of the Penal Code)**. She was sentenced to 3 years 4 months. | Al Jazeera; AP; Dawn |
 | 3 May 2019 | Doan was released early (remission for good behaviour) and returned to Vietnam. | AP 2/5/2019 |
-| Mar 2021 | North Korea cut diplomatic ties with Malaysia after Malaysia extradited a North Korean businessman to the US (not related to this case). | [PERLU SAHKAN]; Wikipedia Malaysia–North Korea relations |
+| 19 Mar 2021 | North Korea cut diplomatic ties after Mun Chol Myong was extradited to the US (not related to this case). | Al Jazeera 19/3/2021; RFA |
 
 ## 3. FAKTA vs DAKWAAN (very important)
 | Item | Status | How to say it in the video |
@@ -98,3 +98,10 @@ Structure (house style, about 6 minutes):
 - [ ] The VX evidence and the clinical symptoms as reported from trial evidence.
 - [ ] The date Siti Aisyah withdrew her appeal.
 - [ ] The facts about the March 2021 diplomatic break.
+
+### Verification update (scripting)
+- [x] Trial / prima facie: Al Jazeera https://www.aljazeera.com/news/2018/8/16/judge-well-planned-conspiracy-to-kill-kim-jong-nam ; The Star https://www.thestar.com.my/news/nation/2018/08/16/jong-nam-murder-trial-female-accused-told-to-enter-defence
+- [x] Pathologist / clinic: Malay Mail https://www.malaymail.com/news/malaysia/2017/10/03/jong-nams-death-due-to-acute-vx-nerve-agent-poisoning-says-witness/1479195 ; AP https://www.washingtontimes.com/news/2017/oct/3/kim-jong-nam-case-vx-poison-killed-brother-north-k/
+- [x] Ties cut 2021: Al Jazeera https://www.aljazeera.com/news/2021/3/19/n-korea-to-cut-ties-with-malaysia-over-us-extradition-ruling
+- [!] Time of death: sources disagree (about 20 minutes vs within two hours). The script says only "dalam perjalanan ke hospital".
+- [ ] Date Siti Aisyah withdrew her appeal (not used in the script).
