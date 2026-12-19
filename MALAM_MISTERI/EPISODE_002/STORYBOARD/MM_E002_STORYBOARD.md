@@ -1,5 +1,5 @@
-# MM_E002 STORYBOARD: 1920×1080 · 24 fps · 5:07 (VO 4:47 + 20 s end card)
-VO locked (Shahrul, 1 take/section). Section starts (s): Hook 0.0 · sting gap 40.4 · Kim Chol 44.4 · Pagi 81.9 · Siasatan 111.1 · Krisis 169.5 · Perbicaraan 196.2 · Penutup 247.9 · end card 286.9–306.9.
+# MM_E002 STORYBOARD: 1920×1080 · 24 fps · 5:03 (VO 4:43 + end card)
+VO locked: **Zain (garau), 1 take/section**. The Start column below was planned on the old Shahrul timing; **the actual cut uses `MM_E002_SCENE_STARTS.json`**, derived from the Zain word timestamps.
 
 ## A. Style prefix (E002, true-crime variant of the house prefix)
 > photorealistic cinematic film still, Malaysia, shot on ARRI Alexa, anamorphic 35mm lens, deep navy and charcoal shadows, cold fluorescent light with sodium-orange accents, subtle dark-red accent, film grain, high dynamic range, moody true-crime documentary, 16:9
@@ -60,5 +60,5 @@ No character sheets: real people are never generated.
 | 042 | 274.3 | "Jadi siapa…" | the black backpack alone on the floor (callback to 008), darker | very slow push | whisper |
 | 043 | 286.9 | end card | **CARD**: "Ingatan buat mangsa." · sources · subscribe; lower half empty | static | sting |
 
-**Hero clips (★):** 003, 019, 026, 034 = **4-clip plan**. **6-clip plan** adds 004 and 023.
+**Hero clips (final):** 003, 004, 019, 026, 034, **041** (023 was dropped: its still had a blood-like spill, so it was cropped and kept as a still).
 **Image count:** 1 reference sheet + 40 stills = 41 images (cards 009, 014 and 043 are made locally).
