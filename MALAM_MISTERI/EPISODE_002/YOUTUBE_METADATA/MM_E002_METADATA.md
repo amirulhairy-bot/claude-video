@@ -9,7 +9,7 @@
 
 ## Description
 ```
-13 Februari 2017. KLIA2. Seorang lelaki dengan pasport bernama "Kim Chol" didekati dua wanita di balai berlepas. Dalam beberapa jam, dia meninggal dunia. Punca kematian: agen saraf VX.
+13 Februari 2017. KLIA2. Seorang lelaki dengan pasport bernama "Kim Chol" didekati dua wanita di balai berlepas. Tidak lama kemudian, dia meninggal dunia. Punca kematian: agen saraf VX.
 
 Dalam KISAH JENAYAH pertama MALAM MISTERI, kita menyusuri kes pembunuhan Kim Jong-nam, abang sebapa pemimpin Korea Utara: siasatan polis, krisis diplomatik Malaysia–Korea Utara, perbicaraan di Mahkamah Tinggi Shah Alam, dan pengakhiran yang mengejutkan.
 
