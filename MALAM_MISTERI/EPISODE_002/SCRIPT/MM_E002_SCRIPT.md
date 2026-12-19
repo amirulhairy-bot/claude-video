@@ -45,7 +45,7 @@ Selepas lebih tiga minggu, satu perjanjian dicapai. Mayat diserahkan. Sembilan r
 
 ## 6. PERBICARAAN & TWIST (3:25–4:20): *perlahan, membina* · Label: FAKTA
 Kedua-dua wanita didakwa membunuh. Hukumannya... mati mandatori.
-Mereka mendakwa, mereka disangka berlakon untuk rancangan gurauan televisyen.
+Mereka mendakwa, mereka menyangka sedang berlakon untuk rancangan gurauan televisyen.
 Pada Ogos dua ribu lapan belas, hakim memutuskan ada kes prima facie, dan memerintahkan mereka membela diri.
 [pause] Tapi... pada Mac dua ribu sembilan belas, pendakwaan menarik balik pertuduhan terhadap Siti Aisyah. Tanpa sebarang sebab. Dia dilepaskan, tanpa dibebaskan, dan pulang ke Jakarta hari itu juga.
 Tiga minggu kemudian, Doan Thi Huong mengaku bersalah atas pertuduhan yang lebih ringan: menyebabkan kecederaan dengan senjata atau cara berbahaya. Dia dibebaskan pada Mei tahun yang sama.
