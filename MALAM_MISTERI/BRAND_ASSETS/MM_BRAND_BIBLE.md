@@ -16,7 +16,8 @@
 - Male, mature, deep, slightly raspy, measured. Talks *to* one listener ("kau") during the story and uses a formal-documentary "anda" in the fact segments.
 - Signature open: "Selamat datang ke Malam Misteri. Setiap malam... ada ceritanya."
 - Signature close: "Ini Malam Misteri. Setiap malam... ada ceritanya." (whispered last 3 words)
-- **ElevenLabs voice (APPROVED, locked for every episode):** *Shahrul – Resonant Documentary Narrator* (`3wAdeKitQJn7okqCfJjb`), model `eleven_v4`.
+- **ElevenLabs voice (APPROVED by the owner after E002, locked for every episode from now on):** *Zain – Powerful Game Character* (`mPe1DSKUjbs1HQLfCR9S`), model `eleven_v4`, every section prefixed with `[low, gravelly]`. Deep "garau" voice, median pitch ≈111 Hz.
+- Previous voice (E001 only): *Shahrul – Resonant Documentary Narrator* (`3wAdeKitQJn7okqCfJjb`). Use only if the owner asks.
 - Baseline settings: Stability 40% · Similarity 75% · Style 40% · Speed 0.90. Adjust per section only within ±10%.
 
 ## 3. Visual identity

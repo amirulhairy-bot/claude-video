@@ -1,6 +1,6 @@
 # MM_E002 PRODUCTION STATUS
 **Episode:** RACUN DI KLIA2: Pembunuhan Kim Jong-nam (KISAH JENAYAH #1)
-**Stage:** FINAL CUT DONE → waiting for the owner to watch/listen, then upload
+**Stage:** APPROVED by the owner (Zain voice + KLIA fix) → ready to upload
 **Final:** `FINAL_VIDEO/MM_E002_FINAL.mp4`, 5:01 (300.9 s), 1920×1080 24 fps, H.264 CRF 17 + AAC 320k, **−14.3 LUFS / −0.9 dBTP**, 259 MB (gitignored, sent to the owner directly). Rebuild: `BRAND_ASSETS/TOOLS/mm_e002_vo_master.py`, `mm_e002_timing.py`, then `mm_e002_roughcut.py`.
 
 ## Credits (ElevenLabs `account_get_usage`)

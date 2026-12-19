@@ -13,7 +13,7 @@ When the owner asks for "a video", "an episode" or "buat video", produce **this 
 - **Subtitles:** burned in. Inter (or Montserrat), white with outline, bottom, 1–2 lines. Timed from ElevenLabs word timestamps.
 
 ## 2. Sound
-- **Narrator:** Shahrul – Resonant Documentary Narrator (`3wAdeKitQJn7okqCfJjb`), `eleven_v4`. **Locked.** One take per section, with v4 audio tags ([whispering], [pause], [low, slow, ominous]).
+- **Narrator:** Zain – Powerful Game Character (`mPe1DSKUjbs1HQLfCR9S`), `eleven_v4`. **Locked (owner approved after E002, both series).** Start every section with `[low, gravelly]`, then the v4 tags ([whispering], [pause], [low], [serious]). One take per section. Follow the TTS pronunciation rules at the end of this file. (E001 used Shahrul `3wAdeKitQJn7okqCfJjb`.)
 - **VO master:** sections joined with gaps: 4 s after the hook (for the sting), 2.5 s before the dramatisation, 1.5 s between the rest. 48 kHz/24-bit, about −16 LUFS.
 - **Music** (ElevenLabs Music v2.5, instrumental, 4 takes; pick by analysis):
   - dread bed about 3:00 under the background and suspense sections;
