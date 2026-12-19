@@ -9,7 +9,7 @@ LEAD = 0.25  # cut slightly before the cue word
 
 # scene -> (section, cue word, occurrence of that word in the section, 1-based)
 CUES = {
- "001": ("01_HOOK", None, 0), "002": ("01_HOOK", "K", 1), "003": ("01_HOOK", "Seorang", 1),
+ "001": ("01_HOOK", None, 0), "002": ("01_HOOK", "Kei-El-Ai-Ei", 1), "003": ("01_HOOK", "Seorang", 1),
  "004": ("01_HOOK", "Dari", 1), "005": ("01_HOOK", "Semuanya", 1), "006": ("01_HOOK", "Dirakam", 1),
  "007": ("01_HOOK", "Keesokan", 1), "008": ("01_HOOK", "Dan", 1), "009": ("01_HOOK", "Selamat", 1),
  "010": ("02_KIMCHOL", None, 0), "011": ("02_KIMCHOL", "Tapi", 1), "012": ("02_KIMCHOL", "Abang", 1),
@@ -40,7 +40,7 @@ def starts():
     return dict(sorted(out.items()))
 
 # Display fixes: TTS spelling -> on-screen spelling
-MERGE = [(["K", "L", "I", "A", "dua"], "KLIA2"), (["V", "X"], "VX"), (["prima", "fasi"], "prima facie")]
+MERGE = [(["KeiElAiEi", "dua"], "KLIA2"), (["K", "L", "I", "A", "dua"], "KLIA2"), (["V", "X"], "VX"), (["prima", "fasi"], "prima facie")]
 def tokens(sec):
     ws = WORDS[sec]; out = []; i = 0
     while i < len(ws):

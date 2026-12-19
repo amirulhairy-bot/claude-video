@@ -17,12 +17,12 @@ Dalam KISAH JENAYAH pertama MALAM MISTERI, kita menyusuri kes pembunuhan Kim Jon
 
 ⏱️ BAB
 0:00 Pagi di KLIA2
-0:44 Siapa "Kim Chol"?
-1:21 Detik-detik terakhir
-1:49 Siasatan & agen saraf VX
-2:45 Krisis diplomatik
-3:12 Perbicaraan & twist
-4:04 Soalan yang belum berjawab
+0:42 Siapa "Kim Chol"?
+1:19 Detik-detik terakhir
+1:47 Siasatan & agen saraf VX
+2:43 Krisis diplomatik
+3:10 Perbicaraan & twist
+4:02 Soalan yang belum berjawab
 
 📚 SUMBER
 • Al Jazeera (2017, 2019): Ri Jong Chol dibebaskan; perjanjian mayat; hukuman Doan Thi Huong
@@ -40,7 +40,7 @@ Dalam KISAH JENAYAH pertama MALAM MISTERI, kita menyusuri kes pembunuhan Kim Jon
 
 #MalamMisteri #KisahJenayah #KimJongNam #KLIA2 #JenayahMalaysia
 ```
-*(Chapters are timed to the final cut, `MM_E002_FINAL.mp4`, 5:03.)*
+*(Chapters are timed to the final cut, `MM_E002_FINAL.mp4`, 5:01.)*
 
 ## Search keywords
 kim jong nam klia2, pembunuhan kim jong nam, racun vx klia2, kes kim jong nam malaysia, siti aisyah doan thi huong, kisah jenayah malaysia, dokumentari jenayah malaysia, kes pembunuhan terkenal malaysia, kim jong nam assassination malaysia, true crime malaysia

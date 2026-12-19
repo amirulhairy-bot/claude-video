@@ -1,7 +1,7 @@
 # MM_E002 PRODUCTION STATUS
 **Episode:** RACUN DI KLIA2: Pembunuhan Kim Jong-nam (KISAH JENAYAH #1)
 **Stage:** FINAL CUT DONE → waiting for the owner to watch/listen, then upload
-**Final:** `FINAL_VIDEO/MM_E002_FINAL.mp4`, 5:03 (302.96 s), 1920×1080 24 fps, H.264 CRF 17 + AAC 320k, **−14.2 LUFS / −0.9 dBTP**, 259 MB (gitignored, sent to the owner directly). Rebuild: `BRAND_ASSETS/TOOLS/mm_e002_timing.py` then `mm_e002_roughcut.py`.
+**Final:** `FINAL_VIDEO/MM_E002_FINAL.mp4`, 5:01 (300.9 s), 1920×1080 24 fps, H.264 CRF 17 + AAC 320k, **−14.3 LUFS / −0.9 dBTP**, 259 MB (gitignored, sent to the owner directly). Rebuild: `BRAND_ASSETS/TOOLS/mm_e002_vo_master.py`, `mm_e002_timing.py`, then `mm_e002_roughcut.py`.
 
 ## Credits (ElevenLabs `account_get_usage`)
 Used before E002: 38,159 → now **85,765** of 155,618. **E002 total: 47,606.** Remaining: 69,853.
@@ -26,7 +26,8 @@ Used before E002: 38,159 → now **85,765** of 155,618. **E002 total: 47,606.** 
 | Stills | DONE: 40 + ref sheet; SC_023 cropped (blood-like spill), original in IMAGES/RAW/ |
 | Cards (local) | DONE: 009 sting, 014 KISAH BENAR · LAKONAN SEMULA, 043 end card "Ingatan buat mangsa" + sources |
 | Hero clips | DONE: 003, 004, 019, 026, 034, 041 (QC: VIDEO_CLIPS/MM_E002_CLIP_QC.md) |
-| Music | DONE: DREAD T1 (bed), CRISIS T2 (hard stop on the twist at 3:34), E001 outro reused; picks in MUSIC/MM_E002_MUSIC_PICKS.md |
+| KLIA fix | DONE: owner said "klea" was wrong. Hook + Penutup re-voiced with the TTS spelling "Kei-El-Ai-Ei dua" (Malaysian letter-by-letter); 541 credits. The old take is in VOICEOVER/ARCHIVE_ZAIN_KLEA/. Subtitles still show "KLIA2". |
+| Music | DONE: DREAD T1 (bed), CRISIS T2 (hard stop on the twist at 3:32), E001 outro reused; picks in MUSIC/MM_E002_MUSIC_PICKS.md |
 | SFX | DONE: 12 new + 5 reused from E001 |
 | Subtitles | DONE: SUBTITLES/MM_E002_SUBTITLES.srt (114 cues, burned in; on-screen spelling KLIA2 / VX / prima facie / Kim Jong-nam) |
 | Final cut | DONE (see above). Objective checks: no silence > 1 s, labels FAKTA ×4 + LAKONAN SEMULA. |

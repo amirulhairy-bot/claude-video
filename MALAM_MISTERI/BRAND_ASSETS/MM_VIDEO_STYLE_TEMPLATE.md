@@ -58,3 +58,14 @@ Build scripts to copy and adapt: `TOOLS/mm_e001_roughcut.py`, `TOOLS/mm_e001_sho
   - Thumbnail: no blood, weapons on bodies, or real victim photos.
   - Mark "Altered or synthetic content" = YES.
 - **Before scripting a crime episode,** produce the research report with a "legal and sensitivity check" section and get the owner's approval of the case choice.
+
+## TTS pronunciation rules (from owner feedback)
+Write acronyms and foreign terms in the TTS text **the way a Malaysian says them**; subtitles keep the normal spelling.
+| On screen | TTS text | Note |
+|---|---|---|
+| KLIA / KLIA2 | `Kei-El-Ai-Ei` / `Kei-El-Ai-Ei dua` | Owner (E002): "K L I A" was read as "klea". Spell acronyms with letter names joined by hyphens. |
+| VX | `V X` | accepted in E002 |
+| prima facie | `prima fasi` | |
+| Macau | `Makau` | Malay spelling |
+| Kim Jong-nam | `Kim Jong Nam` | no hyphen in TTS |
+Rule: any other acronym read letter by letter (PDRM, KLCC, MACC…) → hyphenated letter names, e.g. `Pi-Di-Ar-Em`. Ask the owner to listen to the first one in each episode.
